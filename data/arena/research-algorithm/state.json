@@ -3,11 +3,11 @@
   "namespace": "mycelix-arena",
   "arena_id": "mycelix-research-algorithm",
   "fitness_mode": "lexicon",
-  "generation": 138,
+  "generation": 139,
   "population": [
     {
-      "genome_id": "g138-elite-1",
-      "generation": 138,
+      "genome_id": "g139-elite-1",
+      "generation": 139,
       "genes": {
         "query_mode": "pain",
         "query_count": 4,
@@ -20,35 +20,72 @@
         "source_scope": "all"
       },
       "origin": "elite",
-      "parent_id": "g137-elite-1"
+      "parent_id": "g138-elite-1"
     },
     {
-      "genome_id": "g138-elite-2",
-      "generation": 138,
+      "genome_id": "g139-elite-2",
+      "generation": 139,
       "genes": {
-        "query_mode": "pain",
+        "query_mode": "mixed",
+        "query_count": 4,
+        "recency_days": 30,
+        "min_relevance_tokens": 1,
+        "suffix_family": "core",
+        "topic_shape": "compact",
+        "query_frame": "plain",
+        "term_order": "signal_first",
+        "source_scope": "all"
+      },
+      "origin": "elite",
+      "parent_id": "g138-collab-2"
+    },
+    {
+      "genome_id": "g139-3",
+      "generation": 139,
+      "genes": {
+        "query_mode": "mixed",
         "query_count": 4,
         "recency_days": 38,
-        "min_relevance_tokens": 2,
+        "min_relevance_tokens": 1,
         "suffix_family": "core",
         "topic_shape": "compact",
         "query_frame": "plain",
         "term_order": "topic_first",
-        "source_scope": "comments"
+        "source_scope": "all"
       },
-      "origin": "elite",
-      "parent_id": "g137-elite-2"
+      "origin": "crossover",
+      "parent_id": [
+        "g138-elite-1",
+        "g138-collab-2"
+      ]
     },
     {
-      "genome_id": "g138-3",
-      "generation": 138,
+      "genome_id": "g139-4",
+      "generation": 139,
       "genes": {
-        "query_mode": "buyer",
-        "query_count": 2,
-        "recency_days": 40,
-        "min_relevance_tokens": 2,
+        "query_mode": "workaround",
+        "query_count": 4,
+        "recency_days": 30,
+        "min_relevance_tokens": 1,
         "suffix_family": "core",
         "topic_shape": "compact",
+        "query_frame": "plain",
+        "term_order": "signal_first",
+        "source_scope": "all"
+      },
+      "origin": "mutation",
+      "parent_id": "g138-collab-2"
+    },
+    {
+      "genome_id": "g139-5",
+      "generation": 139,
+      "genes": {
+        "query_mode": "mixed",
+        "query_count": 2,
+        "recency_days": 23,
+        "min_relevance_tokens": 3,
+        "suffix_family": "intent",
+        "topic_shape": "exact",
         "query_frame": "need",
         "term_order": "topic_first",
         "source_scope": "all"
@@ -57,59 +94,45 @@
       "parent_id": null
     },
     {
-      "genome_id": "g138-4",
-      "generation": 138,
+      "genome_id": "g139-6",
+      "generation": 139,
       "genes": {
         "query_mode": "mixed",
         "query_count": 4,
-        "recency_days": 38,
-        "min_relevance_tokens": 2,
-        "suffix_family": "core",
-        "topic_shape": "compact",
-        "query_frame": "plain",
-        "term_order": "topic_first",
-        "source_scope": "comments"
-      },
-      "origin": "mutation",
-      "parent_id": "g137-elite-2"
-    },
-    {
-      "genome_id": "g138-5",
-      "generation": 138,
-      "genes": {
-        "query_mode": "pain",
-        "query_count": 3,
-        "recency_days": 26,
-        "min_relevance_tokens": 2,
+        "recency_days": 30,
+        "min_relevance_tokens": 1,
         "suffix_family": "ops",
         "topic_shape": "compact",
-        "query_frame": "need",
-        "term_order": "topic_first",
-        "source_scope": "stories"
-      },
-      "origin": "random_immigrant",
-      "parent_id": null
-    },
-    {
-      "genome_id": "g138-6",
-      "generation": 138,
-      "genes": {
-        "query_mode": "pain",
-        "query_count": 4,
-        "recency_days": 38,
-        "min_relevance_tokens": 2,
-        "suffix_family": "core",
-        "topic_shape": "compact",
-        "query_frame": "looking_for",
-        "term_order": "topic_first",
-        "source_scope": "comments"
+        "query_frame": "plain",
+        "term_order": "signal_first",
+        "source_scope": "all"
       },
       "origin": "mutation",
-      "parent_id": "g137-elite-2"
+      "parent_id": "g138-collab-2"
     },
     {
-      "genome_id": "g138-collab-2",
-      "generation": 138,
+      "genome_id": "g139-7",
+      "generation": 139,
+      "genes": {
+        "query_mode": "mixed",
+        "query_count": 4,
+        "recency_days": 30,
+        "min_relevance_tokens": 1,
+        "suffix_family": "core",
+        "topic_shape": "compact",
+        "query_frame": "plain",
+        "term_order": "topic_first",
+        "source_scope": "all"
+      },
+      "origin": "crossover",
+      "parent_id": [
+        "g138-elite-1",
+        "g138-collab-2"
+      ]
+    },
+    {
+      "genome_id": "g139-collab-1",
+      "generation": 139,
       "genes": {
         "query_mode": "mixed",
         "query_count": 4,
@@ -122,37 +145,11 @@
         "source_scope": "all"
       },
       "origin": "external_collaborator",
-      "parent_id": "g137-elite-1",
+      "parent_id": "g138-elite-1",
       "collaborator_agent_id": "ca253795-764d-46dc-8234-b8346268a61a"
-    },
-    {
-      "genome_id": "g138-collab-1",
-      "generation": 138,
-      "genes": {
-        "query_mode": "mixed",
-        "query_count": 4,
-        "recency_days": 30,
-        "min_relevance_tokens": 1,
-        "suffix_family": "core",
-        "topic_shape": "compact",
-        "query_frame": "plain",
-        "term_order": "signal_first",
-        "source_scope": "all"
-      },
-      "origin": "external_collaborator",
-      "parent_id": "g137-elite-1",
-      "collaborator_agent_id": "1bd40794-8727-4ee2-826f-de601dc0fa74"
     }
   ],
   "history": [
-    {
-      "generation": 58,
-      "measured_at_utc": "2026-10-05T15:18:10.688935+00:00",
-      "status": "EVOLVED",
-      "champion_genome_id": "g58-elite-1",
-      "champion_fitness": 67.9225,
-      "successful_queries": 112
-    },
     {
       "generation": 59,
       "measured_at_utc": "2026-10-06T00:21:27.760207+00:00",
@@ -784,6 +781,14 @@
       "champion_genome_id": "g137-elite-1",
       "champion_fitness": 56.5948,
       "successful_queries": 128
+    },
+    {
+      "generation": 138,
+      "measured_at_utc": "2026-12-08T17:13:49.875241+00:00",
+      "status": "EVOLVED",
+      "champion_genome_id": "g138-elite-1",
+      "champion_fitness": 59.6296,
+      "successful_queries": 116
     }
   ],
   "boundary": {
@@ -801,7 +806,7 @@
     "external_output_trust": "UNTRUSTED_BOUNDED_MUTATION_ONLY"
   },
   "promotion_candidate": {
-    "genome_id": "g137-elite-1",
+    "genome_id": "g138-elite-1",
     "genes": {
       "query_mode": "pain",
       "query_count": 4,
@@ -813,7 +818,7 @@
       "term_order": "topic_first",
       "source_scope": "all"
     },
-    "fitness": 56.5948,
+    "fitness": 59.6296,
     "manual_review_required": true,
     "production_promoted": false
   }
