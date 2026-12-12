@@ -6,262 +6,213 @@
   "mode": "iterative_baseline_plus_single_llm_mutation",
   "mutation_mode": "substitution_only",
   "mutation_stats": {
-    "attempted": 224,
-    "used": 124,
-    "rejected_invalid": 16,
-    "rejected_too_long": 68,
-    "rejected_topic_drift": 16
+    "attempted": 192,
+    "used": 96,
+    "rejected_invalid": 23,
+    "rejected_too_long": 54,
+    "rejected_topic_drift": 19
   },
-  "captured_at_utc": "2026-12-11T23:57:22.903144+00:00",
+  "captured_at_utc": "2026-12-12T22:45:23.590365+00:00",
   "model": "qwen2.5:3b-instruct-q4_K_M",
   "provider": "local_ollama",
   "search_provider": "hn_algolia_public_read_only",
-  "baseline_champion": "g141-elite-1",
+  "baseline_champion": "g142-elite-2",
   "baseline_metrics": {
-    "fitness": 62.9647,
-    "base_fitness": 62.9647,
+    "fitness": 60.362,
+    "base_fitness": 60.362,
     "support_factor": 1.0,
-    "total_hits": 60,
-    "relevant_hits": 52,
-    "signal_hits": 11,
-    "unique_signal_threads": 7,
-    "buyer_hits": 23,
-    "first_person_buyer_hits": 19,
-    "family_hits": 40,
-    "family_match_rate": 0.7692,
-    "buyer_rate": 0.4423,
-    "first_person_buyer_rate": 0.3654,
-    "precision": 0.2115,
-    "absolute_signal_score": 0.9167,
-    "absolute_thread_score": 0.875,
-    "evidence_volume_score": 76.0,
+    "total_hits": 72,
+    "relevant_hits": 61,
+    "signal_hits": 10,
+    "unique_signal_threads": 9,
+    "buyer_hits": 19,
+    "first_person_buyer_hits": 14,
+    "family_hits": 35,
+    "family_match_rate": 0.5738,
+    "buyer_rate": 0.3115,
+    "first_person_buyer_rate": 0.2295,
+    "precision": 0.1639,
+    "absolute_signal_score": 0.8333,
+    "absolute_thread_score": 1.0,
+    "evidence_volume_score": 77.0,
     "vendor_rejected": 0,
     "supply_rejected": 0
   },
   "final_metrics": {
-    "fitness": 69.6983,
-    "base_fitness": 69.6983,
+    "fitness": 60.362,
+    "base_fitness": 60.362,
     "support_factor": 1.0,
-    "total_hits": 65,
-    "relevant_hits": 58,
-    "signal_hits": 14,
+    "total_hits": 72,
+    "relevant_hits": 61,
+    "signal_hits": 10,
     "unique_signal_threads": 9,
-    "buyer_hits": 26,
-    "first_person_buyer_hits": 20,
-    "family_hits": 43,
-    "family_match_rate": 0.7414,
-    "buyer_rate": 0.4483,
-    "first_person_buyer_rate": 0.3448,
-    "precision": 0.2414,
-    "absolute_signal_score": 1.0,
+    "buyer_hits": 19,
+    "first_person_buyer_hits": 14,
+    "family_hits": 35,
+    "family_match_rate": 0.5738,
+    "buyer_rate": 0.3115,
+    "first_person_buyer_rate": 0.2295,
+    "precision": 0.1639,
+    "absolute_signal_score": 0.8333,
     "absolute_thread_score": 1.0,
-    "evidence_volume_score": 97.0,
+    "evidence_volume_score": 77.0,
     "vendor_rejected": 0,
     "supply_rejected": 0
   },
-  "final_genome": "buyer_swap",
-  "generations_run": 4,
+  "final_genome": "baseline",
+  "generations_run": 3,
   "plateau_patience": 3,
   "max_generations": 8,
   "history": [
     {
       "generation": 1,
-      "parent_fitness": 62.9647,
+      "parent_fitness": 60.362,
       "winner_genome": "buyer_swap",
-      "winner_fitness": 69.6983,
-      "improved": true,
+      "winner_fitness": 63.6358,
+      "improved": false,
       "ranked": [
         {
           "genome": "buyer_swap",
-          "fitness": 69.6983,
-          "accepted": true
-        },
-        {
-          "genome": "drop_word",
-          "fitness": 63.2392,
-          "accepted": false
-        },
-        {
-          "genome": "burden_swap",
-          "fitness": 59.8355,
+          "fitness": 63.6358,
           "accepted": false
         },
         {
           "genome": "signal_synonym",
-          "fitness": 54.947,
+          "fitness": 53.8119,
           "accepted": false
         },
         {
-          "genome": "colloquial_rewrite",
-          "fitness": 41.0256,
+          "genome": "drop_word",
+          "fitness": 46.5219,
+          "accepted": false
+        },
+        {
+          "genome": "burden_swap",
+          "fitness": 31.7544,
           "accepted": false
         },
         {
           "genome": "topic_colloquial",
-          "fitness": 38.443,
+          "fitness": 31.6739,
           "accepted": false
         },
         {
           "genome": "precision_pain",
-          "fitness": 37.0833,
+          "fitness": 30.3333,
           "accepted": false
         },
         {
           "genome": "pain_swap",
-          "fitness": 7.0536,
+          "fitness": 29.5956,
+          "accepted": false
+        },
+        {
+          "genome": "colloquial_rewrite",
+          "fitness": 19.7421,
           "accepted": false
         }
       ]
     },
     {
       "generation": 2,
-      "parent_fitness": 69.6983,
-      "winner_genome": "precision_pain",
-      "winner_fitness": 68.4203,
+      "parent_fitness": 60.362,
+      "winner_genome": "drop_word",
+      "winner_fitness": 64.2982,
       "improved": false,
       "ranked": [
         {
-          "genome": "precision_pain",
-          "fitness": 68.4203,
-          "accepted": false
-        },
-        {
-          "genome": "buyer_swap",
-          "fitness": 67.2131,
-          "accepted": false
-        },
-        {
-          "genome": "signal_synonym",
-          "fitness": 67.2131,
-          "accepted": false
-        },
-        {
           "genome": "drop_word",
-          "fitness": 59.375,
-          "accepted": false
-        },
-        {
-          "genome": "colloquial_rewrite",
-          "fitness": 56.7525,
-          "accepted": false
-        },
-        {
-          "genome": "pain_swap",
-          "fitness": 55.8036,
+          "fitness": 64.2982,
           "accepted": false
         },
         {
           "genome": "burden_swap",
-          "fitness": 55.4566,
+          "fitness": 60.362,
+          "accepted": false
+        },
+        {
+          "genome": "buyer_swap",
+          "fitness": 60.362,
+          "accepted": false
+        },
+        {
+          "genome": "signal_synonym",
+          "fitness": 56.5466,
           "accepted": false
         },
         {
           "genome": "topic_colloquial",
-          "fitness": 50.709,
+          "fitness": 53.5795,
+          "accepted": false
+        },
+        {
+          "genome": "precision_pain",
+          "fitness": 52.6012,
+          "accepted": false
+        },
+        {
+          "genome": "colloquial_rewrite",
+          "fitness": 49.5353,
+          "accepted": false
+        },
+        {
+          "genome": "pain_swap",
+          "fitness": 47.9688,
           "accepted": false
         }
       ]
     },
     {
       "generation": 3,
-      "parent_fitness": 69.6983,
-      "winner_genome": "buyer_swap",
-      "winner_fitness": 67.2131,
+      "parent_fitness": 60.362,
+      "winner_genome": "drop_word",
+      "winner_fitness": 64.2982,
       "improved": false,
       "ranked": [
         {
-          "genome": "buyer_swap",
-          "fitness": 67.2131,
-          "accepted": false
-        },
-        {
-          "genome": "signal_synonym",
-          "fitness": 67.2131,
-          "accepted": false
-        },
-        {
-          "genome": "precision_pain",
-          "fitness": 62.3782,
-          "accepted": false
-        },
-        {
           "genome": "drop_word",
-          "fitness": 59.375,
-          "accepted": false
-        },
-        {
-          "genome": "topic_colloquial",
-          "fitness": 59.375,
-          "accepted": false
-        },
-        {
-          "genome": "colloquial_rewrite",
-          "fitness": 56.7525,
-          "accepted": false
-        },
-        {
-          "genome": "pain_swap",
-          "fitness": 55.8036,
+          "fitness": 64.2982,
           "accepted": false
         },
         {
           "genome": "burden_swap",
-          "fitness": 55.5871,
+          "fitness": 60.362,
           "accepted": false
-        }
-      ]
-    },
-    {
-      "generation": 4,
-      "parent_fitness": 69.6983,
-      "winner_genome": "buyer_swap",
-      "winner_fitness": 67.2131,
-      "improved": false,
-      "ranked": [
+        },
         {
           "genome": "buyer_swap",
-          "fitness": 67.2131,
-          "accepted": false
-        },
-        {
-          "genome": "precision_pain",
-          "fitness": 67.1667,
-          "accepted": false
-        },
-        {
-          "genome": "drop_word",
-          "fitness": 59.375,
+          "fitness": 60.362,
           "accepted": false
         },
         {
           "genome": "topic_colloquial",
-          "fitness": 59.375,
+          "fitness": 53.5795,
           "accepted": false
         },
         {
-          "genome": "signal_synonym",
-          "fitness": 56.7571,
+          "genome": "precision_pain",
+          "fitness": 52.6012,
           "accepted": false
         },
         {
           "genome": "colloquial_rewrite",
-          "fitness": 56.7525,
+          "fitness": 49.5353,
           "accepted": false
         },
         {
           "genome": "pain_swap",
-          "fitness": 55.8036,
+          "fitness": 47.9688,
           "accepted": false
         },
         {
-          "genome": "burden_swap",
-          "fitness": 55.4566,
+          "genome": "signal_synonym",
+          "fitness": 47.1875,
           "accepted": false
         }
       ]
     }
   ],
-  "candidate_better_than_baseline": true,
+  "candidate_better_than_baseline": false,
   "production_promoted": false,
   "boundary": {
     "production_state_write": false,
