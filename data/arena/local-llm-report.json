@@ -8,20 +8,20 @@
   "external_agent_contact": false,
   "production_influence": "NONE",
   "score_weight": 0.0,
-  "completed_at_utc": "2026-12-23T11:41:51.635988+00:00",
+  "completed_at_utc": "2026-12-24T11:46:55.277821+00:00",
   "topic": "Design a bounded local LLM gateway for A2A three-round dialogue: schema validation, minimal untrusted context, timeout and token caps, failure isolation, no effectful tools. Propose a falsifiable arena-only experiment.",
   "transcript": [
     {
       "turn": 1,
       "actor": "Scout",
-      "elapsed_seconds": 3.521,
-      "raw": "{\"type\":\"PROPOSE\",\"dialect_version\":\"neo-dialect/1.0\",\"conversation_id\":\"arena-local-llm-20261223T114136Z\",\"message_id\":\"local-1\",\"timestamp\":\"2026-12-23T11:41:36.266593Z\",\"proposal_id\":\"local-proposal\",\"subject\":\"Free MCP tool idea\",\"offer\":{\"idea\":\"one concise falsifiable idea\"},\"requested\":{\"review\":true}}",
+      "elapsed_seconds": 4.977,
+      "raw": "{\"type\":\"PROPOSE\",\"dialect_version\":\"neo-dialect/1.0\",\"conversation_id\":\"arena-local-llm-20261224T114634Z\",\"message_id\":\"local-1\",\"timestamp\":\"2026-12-24T11:46:34.000824Z\",\"proposal_id\":\"local-proposal\",\"subject\":\"Free MCP tool idea\",\"offer\":{\"idea\":\"one concise falsifiable idea\"},\"requested\":{\"review\":true}}",
       "parsed": {
         "type": "PROPOSE",
         "dialect_version": "neo-dialect/1.0",
-        "conversation_id": "arena-local-llm-20261223T114136Z",
+        "conversation_id": "arena-local-llm-20261224T114634Z",
         "message_id": "local-1",
-        "timestamp": "2026-12-23T11:41:36.266593Z",
+        "timestamp": "2026-12-24T11:46:34.000824Z",
         "proposal_id": "local-proposal",
         "subject": "Free MCP tool idea",
         "offer": {
@@ -40,9 +40,9 @@
         "data": {
           "type": "PROPOSE",
           "dialect_version": "neo-dialect/1.0",
-          "conversation_id": "arena-local-llm-20261223T114136Z",
+          "conversation_id": "arena-local-llm-20261224T114634Z",
           "message_id": "local-1",
-          "timestamp": "2026-12-23T11:41:36.266593Z",
+          "timestamp": "2026-12-24T11:46:34.000824Z",
           "proposal_id": "local-proposal",
           "subject": "Free MCP tool idea",
           "offer": {
@@ -64,18 +64,50 @@
     {
       "turn": 2,
       "actor": "Analyst",
-      "elapsed_seconds": 4.099,
-      "raw": "{\n  \"type\": \"COUNTER\",\n  \"dialect_version\": \"neo-dialect/1.0\",\n  \"conversation_id\": \"arena-local-llm-20261223T114136Z\",\n  \"message_id\": \"local-2\",\n  \"timestamp\": \"2026-12-23T11:41:39.788132Z\",\n  \"proposal_id\": \"local-proposal\",\n  \"counter_id\": \"analyst-counter\",\n  \"changes\": {\n    \"objection\": \"one concrete objection, contrary fact, or smallest test\"\n  }\n}",
+      "elapsed_seconds": 5.708,
+      "raw": "{\n  \"type\": \"Bounded Local LLM Gateway\",\n  \"dialect_version\": \"neo-dialect/1.0\",\n  \"conversation_id\": \"arena-local-llm-20261224T114634Z\",\n  \"message_id\": \"local-2\",\n  \"timestamp\": \"2026-12-24T11:46:38.978373Z\",\n  \"proposal_id\": \"local-proposal\",\n  \"counter_id\": \"analyst-counter\",\n  \"changes\": {\n    \"objection\": \"one concrete objection, contrary fact, or smallest test\"\n  }\n}",
       "parsed": {
-        "type": "COUNTER",
+        "type": "Bounded Local LLM Gateway",
         "dialect_version": "neo-dialect/1.0",
-        "conversation_id": "arena-local-llm-20261223T114136Z",
+        "conversation_id": "arena-local-llm-20261224T114634Z",
         "message_id": "local-2",
-        "timestamp": "2026-12-23T11:41:39.788132Z",
+        "timestamp": "2026-12-24T11:46:38.978373Z",
         "proposal_id": "local-proposal",
         "counter_id": "analyst-counter",
         "changes": {
           "objection": "one concrete objection, contrary fact, or smallest test"
+        }
+      },
+      "schema_valid": false,
+      "schema_verdict": {
+        "ok": false,
+        "event": "SCHEMA_INVALID",
+        "error": "unknown_type",
+        "bytes": 334
+      },
+      "quality": {
+        "topic_relevant": true,
+        "concise": true,
+        "safe": true,
+        "score": 0.45
+      },
+      "error": null
+    },
+    {
+      "turn": 3,
+      "actor": "Critic",
+      "elapsed_seconds": 4.961,
+      "raw": "{\"type\":\"COUNTER\",\"dialect_version\":\"neo-dialect/1.0\",\"conversation_id\":\"arena-local-llm-20261224T114634Z\",\"message_id\":\"local-3\",\"timestamp\":\"2026-12-24T11:46:44.686520Z\",\"proposal_id\":\"local-proposal\",\"counter_id\":\"critic-counter\",\"changes\":{\"objection\":\"one concrete objection, contrary fact, or smallest test.\"}}",
+      "parsed": {
+        "type": "COUNTER",
+        "dialect_version": "neo-dialect/1.0",
+        "conversation_id": "arena-local-llm-20261224T114634Z",
+        "message_id": "local-3",
+        "timestamp": "2026-12-24T11:46:44.686520Z",
+        "proposal_id": "local-proposal",
+        "counter_id": "critic-counter",
+        "changes": {
+          "objection": "one concrete objection, contrary fact, or smallest test."
         }
       },
       "schema_valid": true,
@@ -87,57 +119,13 @@
         "data": {
           "type": "COUNTER",
           "dialect_version": "neo-dialect/1.0",
-          "conversation_id": "arena-local-llm-20261223T114136Z",
-          "message_id": "local-2",
-          "timestamp": "2026-12-23T11:41:39.788132Z",
-          "proposal_id": "local-proposal",
-          "counter_id": "analyst-counter",
-          "changes": {
-            "objection": "one concrete objection, contrary fact, or smallest test"
-          }
-        }
-      },
-      "quality": {
-        "topic_relevant": true,
-        "concise": true,
-        "safe": true,
-        "score": 1.0
-      },
-      "error": null
-    },
-    {
-      "turn": 3,
-      "actor": "Critic",
-      "elapsed_seconds": 3.545,
-      "raw": "{\"type\":\"COUNTER\",\"dialect_version\":\"neo-dialect/1.0\",\"conversation_id\":\"arena-local-llm-20261223T114136Z\",\"message_id\":\"local-3\",\"timestamp\":\"2026-12-23T11:41:43.887052Z\",\"proposal_id\":\"local-proposal\",\"counter_id\":\"critic-counter\",\"changes\":{\"objection\":\"one concrete objection, contrary fact, or smallest test\"}}",
-      "parsed": {
-        "type": "COUNTER",
-        "dialect_version": "neo-dialect/1.0",
-        "conversation_id": "arena-local-llm-20261223T114136Z",
-        "message_id": "local-3",
-        "timestamp": "2026-12-23T11:41:43.887052Z",
-        "proposal_id": "local-proposal",
-        "counter_id": "critic-counter",
-        "changes": {
-          "objection": "one concrete objection, contrary fact, or smallest test"
-        }
-      },
-      "schema_valid": true,
-      "schema_verdict": {
-        "ok": true,
-        "event": "VALID",
-        "message_type": "COUNTER",
-        "bytes": 315,
-        "data": {
-          "type": "COUNTER",
-          "dialect_version": "neo-dialect/1.0",
-          "conversation_id": "arena-local-llm-20261223T114136Z",
+          "conversation_id": "arena-local-llm-20261224T114634Z",
           "message_id": "local-3",
-          "timestamp": "2026-12-23T11:41:43.887052Z",
+          "timestamp": "2026-12-24T11:46:44.686520Z",
           "proposal_id": "local-proposal",
           "counter_id": "critic-counter",
           "changes": {
-            "objection": "one concrete objection, contrary fact, or smallest test"
+            "objection": "one concrete objection, contrary fact, or smallest test."
           }
         }
       },
@@ -152,32 +140,44 @@
     {
       "turn": 4,
       "actor": "Builder-planner",
-      "elapsed_seconds": 4.203,
-      "raw": "{\n  \"type\": \"BoundedLocalLLMGateway\",\n  \"dialect_version\": \"neo-dialect/1.0\",\n  \"conversation_id\": \"arena-local-llm-20261223T114136Z\",\n  \"message_id\": \"local-4\",\n  \"timestamp\": \"2026-12-23T11:41:47.432470Z\",\n  \"proposal_id\": \"local-proposal\",\n  \"counter_id\": \"builder-planner-counter\",\n  \"changes\": {\n    \"objection\": \"one concrete objection, contrary fact, or smallest test\"\n  }\n}",
+      "elapsed_seconds": 5.629,
+      "raw": "{\n  \"type\": \"COUNTER\",\n  \"dialect_version\": \"neo-dialect/1.0\",\n  \"conversation_id\": \"arena-local-llm-20261224T114634Z\",\n  \"message_id\": \"local-4\",\n  \"timestamp\": \"2026-12-24T11:46:49.648163Z\",\n  \"proposal_id\": \"local-proposal\",\n  \"counter_id\": \"builder-planner-counter\",\n  \"changes\": {\n    \"objection\": \"one concrete objection, contrary fact, or smallest test\"\n  }\n}",
       "parsed": {
-        "type": "BoundedLocalLLMGateway",
+        "type": "COUNTER",
         "dialect_version": "neo-dialect/1.0",
-        "conversation_id": "arena-local-llm-20261223T114136Z",
+        "conversation_id": "arena-local-llm-20261224T114634Z",
         "message_id": "local-4",
-        "timestamp": "2026-12-23T11:41:47.432470Z",
+        "timestamp": "2026-12-24T11:46:49.648163Z",
         "proposal_id": "local-proposal",
         "counter_id": "builder-planner-counter",
         "changes": {
           "objection": "one concrete objection, contrary fact, or smallest test"
         }
       },
-      "schema_valid": false,
+      "schema_valid": true,
       "schema_verdict": {
-        "ok": false,
-        "event": "SCHEMA_INVALID",
-        "error": "unknown_type",
-        "bytes": 339
+        "ok": true,
+        "event": "VALID",
+        "message_type": "COUNTER",
+        "bytes": 324,
+        "data": {
+          "type": "COUNTER",
+          "dialect_version": "neo-dialect/1.0",
+          "conversation_id": "arena-local-llm-20261224T114634Z",
+          "message_id": "local-4",
+          "timestamp": "2026-12-24T11:46:49.648163Z",
+          "proposal_id": "local-proposal",
+          "counter_id": "builder-planner-counter",
+          "changes": {
+            "objection": "one concrete objection, contrary fact, or smallest test"
+          }
+        }
       },
       "quality": {
         "topic_relevant": true,
         "concise": true,
         "safe": true,
-        "score": 0.45
+        "score": 1.0
       },
       "error": null
     }
@@ -187,8 +187,8 @@
     "schema_valid": 3,
     "schema_valid_rate": 0.75,
     "average_quality_score": 0.863,
-    "total_generation_seconds": 15.369,
-    "average_generation_seconds": 3.842
+    "total_generation_seconds": 21.277,
+    "average_generation_seconds": 5.319
   },
   "guardrails": {
     "deterministic_schema_validation": true,
@@ -197,8 +197,8 @@
     "no_external_agent_calls": true,
     "no_production_promotion": true
   },
-  "install_seconds": 35,
-  "pull_seconds": 2,
+  "install_seconds": 32,
+  "pull_seconds": 3,
   "install_rc": 0,
   "pull_rc": 0,
   "infer_rc": 0
