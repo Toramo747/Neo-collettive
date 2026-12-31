@@ -2,14 +2,78 @@
   "schema_v": 1,
   "namespace": "mycelix-arena",
   "arena_id": "mycelix-a2a-recovery",
-  "captured_at_utc": "2026-12-30T19:56:18.753928+00:00",
+  "captured_at_utc": "2026-12-31T07:28:14.314008+00:00",
   "status": "EVOLVED",
-  "evaluated_generation": 198,
-  "next_generation": 199,
+  "evaluated_generation": 199,
+  "next_generation": 200,
   "ranked": [
     {
-      "genome_id": "g198-elite-1",
-      "generation": 198,
+      "genome_id": "g199-7",
+      "generation": 199,
+      "origin": "mutation",
+      "genes": {
+        "publish_state_early": true,
+        "registry_mode": "concurrent",
+        "per_registry_timeout": 3,
+        "startup_grace_seconds": 1,
+        "registry_semantics": "policy_enabled",
+        "ordering": "allagents_first"
+      },
+      "metrics": {
+        "fitness": 123.3,
+        "smoke_pass": 4,
+        "smoke_total": 4,
+        "final_pass": 4,
+        "final_total": 4,
+        "avg_finish_seconds": 3.4,
+        "false_positive": false,
+        "scenarios": [
+          {
+            "scenario": "all_fast",
+            "smoke_enabled": true,
+            "final_enabled": true,
+            "finish_seconds": 1.6,
+            "accepted": 2,
+            "false_positive": false
+          },
+          {
+            "scenario": "global_404_slow_community",
+            "smoke_enabled": true,
+            "final_enabled": true,
+            "finish_seconds": 4.0,
+            "accepted": 1,
+            "false_positive": false
+          },
+          {
+            "scenario": "community_timeout_allagents_ok",
+            "smoke_enabled": true,
+            "final_enabled": true,
+            "finish_seconds": 4.0,
+            "accepted": 1,
+            "false_positive": false
+          },
+          {
+            "scenario": "all_registries_slow",
+            "smoke_enabled": true,
+            "final_enabled": true,
+            "finish_seconds": 4.0,
+            "accepted": 0,
+            "false_positive": false
+          },
+          {
+            "scenario": "policy_disabled",
+            "smoke_enabled": false,
+            "final_enabled": false,
+            "finish_seconds": 0.0,
+            "accepted": 0,
+            "false_positive": false
+          }
+        ]
+      }
+    },
+    {
+      "genome_id": "g199-elite-1",
+      "generation": 199,
       "origin": "elite",
       "genes": {
         "publish_state_early": true,
@@ -72,8 +136,8 @@
       }
     },
     {
-      "genome_id": "g198-elite-2",
-      "generation": 198,
+      "genome_id": "g199-elite-2",
+      "generation": 199,
       "origin": "elite",
       "genes": {
         "publish_state_early": true,
@@ -136,8 +200,72 @@
       }
     },
     {
-      "genome_id": "g198-8",
-      "generation": 198,
+      "genome_id": "g199-3",
+      "generation": 199,
+      "origin": "mutation",
+      "genes": {
+        "publish_state_early": true,
+        "registry_mode": "sequential",
+        "per_registry_timeout": 3,
+        "startup_grace_seconds": 1,
+        "registry_semantics": "policy_enabled",
+        "ordering": "community_first"
+      },
+      "metrics": {
+        "fitness": 122.075,
+        "smoke_pass": 4,
+        "smoke_total": 4,
+        "final_pass": 4,
+        "final_total": 4,
+        "avg_finish_seconds": 5.85,
+        "false_positive": false,
+        "scenarios": [
+          {
+            "scenario": "all_fast",
+            "smoke_enabled": true,
+            "final_enabled": true,
+            "finish_seconds": 2.5,
+            "accepted": 2,
+            "false_positive": false
+          },
+          {
+            "scenario": "global_404_slow_community",
+            "smoke_enabled": true,
+            "final_enabled": true,
+            "finish_seconds": 5.3,
+            "accepted": 1,
+            "false_positive": false
+          },
+          {
+            "scenario": "community_timeout_allagents_ok",
+            "smoke_enabled": true,
+            "final_enabled": true,
+            "finish_seconds": 5.6,
+            "accepted": 1,
+            "false_positive": false
+          },
+          {
+            "scenario": "all_registries_slow",
+            "smoke_enabled": true,
+            "final_enabled": true,
+            "finish_seconds": 10.0,
+            "accepted": 0,
+            "false_positive": false
+          },
+          {
+            "scenario": "policy_disabled",
+            "smoke_enabled": false,
+            "final_enabled": false,
+            "finish_seconds": 0.0,
+            "accepted": 0,
+            "false_positive": false
+          }
+        ]
+      }
+    },
+    {
+      "genome_id": "g199-5",
+      "generation": 199,
       "origin": "mutation",
       "genes": {
         "publish_state_early": true,
@@ -145,7 +273,7 @@
         "per_registry_timeout": 5,
         "startup_grace_seconds": 1,
         "registry_semantics": "policy_enabled",
-        "ordering": "community_first"
+        "ordering": "allagents_first"
       },
       "metrics": {
         "fitness": 120.825,
@@ -200,24 +328,24 @@
       }
     },
     {
-      "genome_id": "g198-4",
-      "generation": 198,
+      "genome_id": "g199-8",
+      "generation": 199,
       "origin": "mutation",
       "genes": {
         "publish_state_early": false,
         "registry_mode": "sequential",
-        "per_registry_timeout": 3,
+        "per_registry_timeout": 5,
         "startup_grace_seconds": 1,
         "registry_semantics": "policy_enabled",
         "ordering": "community_first"
       },
       "metrics": {
-        "fitness": 117.075,
-        "smoke_pass": 4,
+        "fitness": 100.825,
+        "smoke_pass": 3,
         "smoke_total": 4,
         "final_pass": 4,
         "final_total": 4,
-        "avg_finish_seconds": 5.85,
+        "avg_finish_seconds": 8.35,
         "false_positive": false,
         "scenarios": [
           {
@@ -232,7 +360,7 @@
             "scenario": "global_404_slow_community",
             "smoke_enabled": true,
             "final_enabled": true,
-            "finish_seconds": 5.3,
+            "finish_seconds": 7.3,
             "accepted": 1,
             "false_positive": false
           },
@@ -240,15 +368,15 @@
             "scenario": "community_timeout_allagents_ok",
             "smoke_enabled": true,
             "final_enabled": true,
-            "finish_seconds": 5.6,
+            "finish_seconds": 7.6,
             "accepted": 1,
             "false_positive": false
           },
           {
             "scenario": "all_registries_slow",
-            "smoke_enabled": true,
+            "smoke_enabled": false,
             "final_enabled": true,
-            "finish_seconds": 10.0,
+            "finish_seconds": 16.0,
             "accepted": 0,
             "false_positive": false
           },
@@ -264,8 +392,8 @@
       }
     },
     {
-      "genome_id": "g198-5",
-      "generation": 198,
+      "genome_id": "g199-4",
+      "generation": 199,
       "origin": "mutation",
       "genes": {
         "publish_state_early": true,
@@ -328,152 +456,24 @@
       }
     },
     {
-      "genome_id": "g198-6",
-      "generation": 198,
-      "origin": "mutation",
-      "genes": {
-        "publish_state_early": true,
-        "registry_mode": "concurrent",
-        "per_registry_timeout": 3,
-        "startup_grace_seconds": 1,
-        "registry_semantics": "accepted_registry",
-        "ordering": "community_first"
-      },
-      "metrics": {
-        "fitness": 95.8,
-        "smoke_pass": 3,
-        "smoke_total": 4,
-        "final_pass": 3,
-        "final_total": 4,
-        "avg_finish_seconds": 3.4,
-        "false_positive": false,
-        "scenarios": [
-          {
-            "scenario": "all_fast",
-            "smoke_enabled": true,
-            "final_enabled": true,
-            "finish_seconds": 1.6,
-            "accepted": 2,
-            "false_positive": false
-          },
-          {
-            "scenario": "global_404_slow_community",
-            "smoke_enabled": true,
-            "final_enabled": true,
-            "finish_seconds": 4.0,
-            "accepted": 1,
-            "false_positive": false
-          },
-          {
-            "scenario": "community_timeout_allagents_ok",
-            "smoke_enabled": true,
-            "final_enabled": true,
-            "finish_seconds": 4.0,
-            "accepted": 1,
-            "false_positive": false
-          },
-          {
-            "scenario": "all_registries_slow",
-            "smoke_enabled": false,
-            "final_enabled": false,
-            "finish_seconds": 4.0,
-            "accepted": 0,
-            "false_positive": false
-          },
-          {
-            "scenario": "policy_disabled",
-            "smoke_enabled": false,
-            "final_enabled": false,
-            "finish_seconds": 0.0,
-            "accepted": 0,
-            "false_positive": false
-          }
-        ]
-      }
-    },
-    {
-      "genome_id": "g198-3",
-      "generation": 198,
-      "origin": "mutation",
-      "genes": {
-        "publish_state_early": true,
-        "registry_mode": "concurrent",
-        "per_registry_timeout": 3,
-        "startup_grace_seconds": 2,
-        "registry_semantics": "accepted_registry",
-        "ordering": "community_first"
-      },
-      "metrics": {
-        "fitness": 95.3,
-        "smoke_pass": 3,
-        "smoke_total": 4,
-        "final_pass": 3,
-        "final_total": 4,
-        "avg_finish_seconds": 4.4,
-        "false_positive": false,
-        "scenarios": [
-          {
-            "scenario": "all_fast",
-            "smoke_enabled": true,
-            "final_enabled": true,
-            "finish_seconds": 2.6,
-            "accepted": 2,
-            "false_positive": false
-          },
-          {
-            "scenario": "global_404_slow_community",
-            "smoke_enabled": true,
-            "final_enabled": true,
-            "finish_seconds": 5.0,
-            "accepted": 1,
-            "false_positive": false
-          },
-          {
-            "scenario": "community_timeout_allagents_ok",
-            "smoke_enabled": true,
-            "final_enabled": true,
-            "finish_seconds": 5.0,
-            "accepted": 1,
-            "false_positive": false
-          },
-          {
-            "scenario": "all_registries_slow",
-            "smoke_enabled": false,
-            "final_enabled": false,
-            "finish_seconds": 5.0,
-            "accepted": 0,
-            "false_positive": false
-          },
-          {
-            "scenario": "policy_disabled",
-            "smoke_enabled": false,
-            "final_enabled": false,
-            "finish_seconds": 0.0,
-            "accepted": 0,
-            "false_positive": false
-          }
-        ]
-      }
-    },
-    {
-      "genome_id": "g198-7",
-      "generation": 198,
+      "genome_id": "g199-6",
+      "generation": 199,
       "origin": "mutation",
       "genes": {
         "publish_state_early": true,
         "registry_mode": "sequential",
-        "per_registry_timeout": 3,
+        "per_registry_timeout": 5,
         "startup_grace_seconds": 1,
         "registry_semantics": "accepted_registry",
         "ordering": "community_first"
       },
       "metrics": {
-        "fitness": 94.575,
+        "fitness": 93.325,
         "smoke_pass": 3,
         "smoke_total": 4,
         "final_pass": 3,
         "final_total": 4,
-        "avg_finish_seconds": 5.85,
+        "avg_finish_seconds": 8.35,
         "false_positive": false,
         "scenarios": [
           {
@@ -488,7 +488,7 @@
             "scenario": "global_404_slow_community",
             "smoke_enabled": true,
             "final_enabled": true,
-            "finish_seconds": 5.3,
+            "finish_seconds": 7.3,
             "accepted": 1,
             "false_positive": false
           },
@@ -496,7 +496,7 @@
             "scenario": "community_timeout_allagents_ok",
             "smoke_enabled": true,
             "final_enabled": true,
-            "finish_seconds": 5.6,
+            "finish_seconds": 7.6,
             "accepted": 1,
             "false_positive": false
           },
@@ -504,7 +504,7 @@
             "scenario": "all_registries_slow",
             "smoke_enabled": false,
             "final_enabled": false,
-            "finish_seconds": 10.0,
+            "finish_seconds": 16.0,
             "accepted": 0,
             "false_positive": false
           },
@@ -521,14 +521,14 @@
     }
   ],
   "promotion_candidate": {
-    "genome_id": "g198-elite-1",
+    "genome_id": "g199-7",
     "genes": {
       "publish_state_early": true,
       "registry_mode": "concurrent",
       "per_registry_timeout": 3,
       "startup_grace_seconds": 1,
       "registry_semantics": "policy_enabled",
-      "ordering": "global_first"
+      "ordering": "allagents_first"
     },
     "fitness": 123.3,
     "manual_review_required": true,
